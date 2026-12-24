@@ -1,0 +1,174 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f6fa"><title>ミオミオの勉強部屋</title><style>:root{--bg:#f9f7fa;--surface:#fff;--ink:#29232e;--sub:#77717e;--line:#eae5ec;--accent:#932c50;--light:#f9eaf0;--green:#16734e;--red:#b32f45;font-family:"Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:16px}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;grid-template-columns:244px minmax(0,1fr)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;transition:background .15s,transform .15s}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d19fb5;outline-offset:2px}aside{background:#fff;border-right:1px solid var(--line);padding:30px 18px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}.identity{display:flex;gap:10px;align-items:center;margin-bottom:38px;padding:0 3px}.identity strong{font-size:15px;white-space:nowrap}.identity small{display:block;color:var(--sub);font-size:12px;margin-top:4px}.mark{width:44px;height:44px;flex:none;border-radius:14px;background:var(--accent);color:#fff;font-size:25px;font-weight:700;display:grid;place-items:center}nav{display:grid;gap:7px}nav button{display:flex;align-items:center;gap:12px;text-align:left;padding:13px 14px;border-radius:9px;color:var(--sub);background:transparent;font-weight:600}nav button span{font-size:20px;width:22px;text-align:center}nav button.active,nav button:hover{color:var(--accent);background:var(--light)}.side-bottom{margin-top:auto;border-top:1px solid var(--line);padding-top:18px}.tiny{font-size:13px;color:var(--sub);line-height:1.5}.plain{background:none;color:var(--accent);font-size:13px;padding:8px 0;text-align:left;display:block}main{max-width:1120px;width:100%;margin:auto;padding:25px 44px 16px;min-height:100vh;display:flex;flex-direction:column}header{display:flex;justify-content:space-between;align-items:center;color:var(--sub);font-size:14px;margin-bottom:35px}.streak{color:var(--accent);font-weight:650}h1{font-size:clamp(26px,3.3vw,36px);letter-spacing:-.04em;line-height:1.4;margin:0 0 10px}h2{font-size:20px;margin:0 0 14px}p{line-height:1.7;margin:0 0 14px}.muted{color:var(--sub)}.hero{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:22px}.hero .motif{font-size:75px;color:#d9bdca;font-family:serif;line-height:1;user-select:none}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}.metric,.panel{background:var(--surface);border-radius:15px;border:1px solid var(--line);padding:22px}.metric span{font-size:14px;color:var(--sub)}.metric strong{font-size:30px;display:block;margin:7px 0 2px;font-variant-numeric:tabular-nums}.metric small{font-size:13px;color:var(--sub)}.panel{margin-bottom:20px}.levelgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0 23px}.level{position:relative;text-align:left;border:1px solid var(--line);background:white;border-radius:11px;padding:15px 13px;color:var(--ink);min-height:99px}.level.selected{border:2px solid var(--accent);padding:14px 12px;background:#fff7fa}.level b{display:block;font-size:18px;margin-bottom:5px}.level small{color:var(--sub);font-size:13px}.meter{height:5px;background:#eee9ef;border-radius:8px;overflow:hidden;margin-top:11px}.meter i{height:100%;display:block;background:var(--accent);border-radius:8px;transition:width .2s}.controls{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.field{display:grid;gap:7px;flex:1;min-width:130px}.field label{font-size:14px;font-weight:650}.primary,.secondary,.danger{border-radius:9px;padding:13px 20px;font-weight:700;min-height:46px}.primary{background:var(--accent);color:white}.primary:hover{background:#76203e}.primary:disabled{opacity:.46;cursor:not-allowed}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}.secondary:hover{background:#f7f2f7}.danger{background:#fff0f2;color:var(--red)}input,select,textarea{background:white;border:1px solid #dfd8e1;border-radius:9px;padding:12px 13px;color:var(--ink);width:100%;min-height:46px}textarea{resize:vertical}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.section-head h2{margin:0}.pill{font-size:13px;font-weight:650;border-radius:100px;background:#f1edf2;color:var(--sub);padding:5px 10px;white-space:nowrap}.pill.ok{background:#e4f5eb;color:var(--green)}.pill.bad{background:#ffebef;color:var(--red)}.pill.leveltag{background:var(--light);color:var(--accent)}.question-shell{max-width:760px;margin:0 auto}.quiz-progress{display:flex;justify-content:space-between;align-items:center;font-weight:650;font-size:14px}.quiz-card{text-align:center;padding:35px 28px;margin:18px 0}.quiz-word{font-size:clamp(34px,6vw,68px);font-weight:700;line-height:1.45;overflow-wrap:anywhere;margin:42px 0;letter-spacing:.03em}.answer-row{display:flex;gap:10px;max-width:560px;margin:0 auto}.answer-row input{text-align:center;font-size:20px}.feedback{text-align:left;border-radius:12px;margin-top:20px;padding:18px 20px}.feedback.good{background:#e9f7ef;color:var(--green)}.feedback.bad{background:#fff0f3;color:var(--red)}.feedback .details{color:var(--ink);font-size:15px;margin-top:12px;line-height:1.75}.feedback strong{font-size:20px}.wide{width:100%}.result-summary{text-align:center;padding:32px 20px}.score-number{font-size:60px;font-weight:750;color:var(--accent);line-height:1.2}.wordlist{display:grid;gap:0}.wordrow{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}.wordrow:last-child{border-bottom:0}.wordrow .wordbody{flex:1;min-width:0}.wordrow .wordbody strong{display:block;font-size:21px;overflow-wrap:anywhere;margin-bottom:4px}.reading{color:var(--accent);font-size:15px}.wordrow .wordbody small{display:block;font-size:13px;color:var(--sub);margin-top:5px;line-height:1.5}.wordrow .rowactions{display:flex;gap:6px;flex-wrap:wrap}.smallbtn{border:1px solid var(--line);background:white;padding:7px 10px;color:var(--sub);border-radius:7px;font-size:13px}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.filters input{flex:2;min-width:180px}.filters select{flex:1;min-width:110px}.empty{padding:30px 10px;text-align:center;color:var(--sub)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.formgrid .span{grid-column:1/-1}footer{margin-top:auto;padding:24px 0 0;color:var(--sub);font-size:13px;text-align:center}#toast{position:fixed;bottom:20px;right:20px;background:#29232e;color:white;padding:12px 18px;border-radius:10px;display:none;z-index:5;max-width:90vw}#toast.show{display:block}.round-note{background:#f9edf2;color:var(--accent);padding:12px 15px;border-radius:10px;margin:12px 0;font-size:14px}.statline{display:flex;gap:12px;justify-content:space-between;align-items:center}.sp-16{height:16px}
+@media(max-width:780px){body{display:block}aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:14px 15px;gap:12px}.identity{margin:0}.identity small{font-size:11px}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}nav button{padding:8px 5px;justify-content:center;gap:3px;font-size:12px;white-space:nowrap}nav button span{font-size:17px;width:auto}.side-bottom{display:flex;gap:9px;margin:0;padding-top:8px;align-items:center;flex-wrap:wrap}.side-bottom .tiny{font-size:12px}.plain{font-size:12px;padding:2px 0}main{padding:17px 16px;min-height:75vh}header{margin-bottom:22px}.hero .motif{font-size:49px}.metrics{gap:7px}.metric{padding:13px 9px}.metric span,.metric small{font-size:12px}.metric strong{font-size:25px}.panel{padding:16px}.levelgrid{grid-template-columns:repeat(2,1fr)}.controls .primary{width:100%}.quiz-card{padding:24px 16px}.quiz-word{margin:30px 0}.answer-row{display:grid;grid-template-columns:minmax(0,1fr) auto}.answer-row button{padding:10px 14px}.formgrid{grid-template-columns:1fr}.wordrow{flex-wrap:wrap;gap:7px}.wordrow .wordbody{flex-basis:70%}.rowactions{width:100%;justify-content:end}}
+</style></head><body>
+<aside><div class="identity"><div class="mark">漢</div><div><strong>ミオミオの勉強部屋</strong><small>良い女になる計画</small></div></div><nav><button data-page="home" class="active"><span>⌂</span> ホーム</button><button data-page="words"><span>▤</span> 漢字帳</button><button data-page="review"><span>↻</span> 苦手漢字</button><button data-page="add"><span>＋</span> 漢字を追加</button></nav><div class="side-bottom"><div class="tiny">学習データはこのブラウザに保存</div><button id="export" class="plain">バックアップを書き出す</button><button id="import" class="plain">バックアップを読み込む</button><input id="import-file" type="file" accept=".json" hidden></div></aside>
+<main><header><span id="breadcrumb">ホーム</span><span class="streak" id="today"></span></header><div id="screen"></div><footer>自分のペースで、一問ずつ。</footer></main><div id="toast" role="status" aria-live="polite"></div>
+<script>const raw = {
+2:`率いる|ひきいる|集団を導く|率（りつ）：確率／率（そつ）：統率
+転覆|てんぷく|ひっくり返ること|覆う（おおう）、覆す（くつがえす）
+若しも|もしも|仮にそうなら|若い（わかい）、若しくは（もしくは）
+執念|しゅうねん|強く思い続ける気持ち|執着（しゅうちゃく）、執行（しっこう）
+城下町|じょうかまち|城の周りに栄えた町|城（しろ）、落城（らくじょう）
+矛先|ほこさき|攻撃や非難が向く先|矛盾（むじゅん）
+遣唐使|けんとうし|唐に派遣された使節|派遣（はけん）、遣う（つかう）
+遣隋使|けんずいし|隋に派遣された使節|使者（ししゃ）、派遣（はけん）
+老舗|しにせ|長く続く店|店舗（てんぽ）、老いる（おいる）
+蚕|かいこ|絹糸を作る昆虫|養蚕（ようさん）
+宮殿|きゅうでん|王などが住む建物|宮（みや）、殿様（とのさま）
+大臣|だいじん|国の行政を担う役職|臣下（しんか）
+古今和歌集|こきんわかしゅう|平安時代の勅撰和歌集|古今（ここん）、和歌（わか）`,
+3:`有頂天|うちょうてん|喜びで夢中になること|頂上（ちょうじょう）、頂く（いただく）
+古刹|こさつ|歴史のある寺|名刹（めいさつ）
+碁石|ごいし|囲碁に使う石|囲碁（いご）
+鋳型|いがた|溶かした金属を流す型|鋳造（ちゅうぞう）、鋳る（いる）
+慈しむ|いつくしむ|愛情を持って大切にする|慈愛（じあい）、慈悲（じひ）
+訃報|ふほう|人が亡くなった知らせ|報告（ほうこく）
+適宜|てきぎ|状況に合わせて適切に|便宜（べんぎ）、適切（てきせつ）
+甚平|じんべい|夏向けの和服|甚だしい（はなはだしい）
+麓|ふもと|山の下の方|山麓（さんろく）
+珠玉|しゅぎょく|優れた美しいもの|真珠（しんじゅ）、数珠（じゅず）
+臨済宗|りんざいしゅう|禅宗の一派|臨む（のぞむ）、救済（きゅうさい）
+居丈高|いたけだか|威圧的な態度|居る（いる）、丈（たけ）
+酢酸|さくさん|酢の酸味の主成分|酢（す）、酸味（さんみ）
+旋風|せんぷう|渦巻く風・大きな反響|旋回（せんかい）、旋律（せんりつ）
+省みる|かえりみる|自分の行いを振り返る|反省（はんせい）、省く（はぶく）
+逐一|ちくいち|一つずつ漏れなく|駆逐（くちく）
+長篠の戦い|ながしののたたかい|戦国時代の合戦|篠（しの）
+元帥|げんすい|軍の最高位など|将帥（しょうすい）
+囲炉裏|いろり|床に設けた火をたく場所|囲う（かこう）、暖炉（だんろ）
+戊辰|ぼしん|干支の一つ|戊辰戦争（ぼしんせんそう）
+親不知|おやしらず|奥に生える第三大臼歯|親（おや）、知る（しる）
+尊王攘夷運動|そんのうじょういうんどう|天皇を尊び外国勢力を排する運動|尊敬（そんけい）、攘夷（じょうい）
+閑古鳥|かんこどり|カッコウ・客が来ず寂しい様子|閑散（かんさん）
+胃潰瘍|いかいよう|胃の粘膜が深く傷つく病気|潰れる（つぶれる）
+陳謝|ちんしゃ|事情を述べて謝る|陳列（ちんれつ）、謝罪（しゃざい）
+桓武天皇|かんむてんのう|平安京へ都を移した天皇|天皇（てんのう）
+早合点|はやがてん|よく確かめず分かったと思う|合点（がてん）
+格別のご厚情|かくべつのごこうじょう|特別な心遣い|厚い（あつい）、情け（なさけ）
+行脚|あんぎゃ|各地を巡り歩くこと|脚（あし）、脚本（きゃくほん）
+野暮|やぼ|洗練されていないこと|暮らす（くらす）、日暮れ（ひぐれ）
+管轄外|かんかつがい|担当する範囲の外|所轄（しょかつ）、管理（かんり）
+前方後円墳|ぜんぽうこうえんふん|前が四角く後ろが丸い古墳|古墳（こふん）
+攪拌|かくはん|かき混ぜること|撹拌（かくはん）
+追悼文|ついとうぶん|故人をしのぶ文章|哀悼（あいとう）、悼む（いたむ）
+公の場|おおやけのば|私的ではない場所|公共（こうきょう）、公表（こうひょう）
+荘園|しょうえん|歴史上の私有地など|別荘（べっそう）、荘厳（そうごん）
+日宋貿易|にっそうぼうえき|日本と宋の貿易|貿易（ぼうえき）、宋（そう）
+寛ぐ|くつろぐ|ゆったり休む|寛容（かんよう）、寛大（かんだい）
+大宝律令|たいほうりつりょう|701年に制定された法典|律令（りつりょう）、法律（ほうりつ）
+恋う|こう|恋しく思う|恋愛（れんあい）、恋しい（こいしい）
+摂政|せっしょう|君主に代わり政治を行う役|摂取（せっしゅ）、摂氏（せっし）
+翻す|ひるがえす|裏返す・態度を変える|翻訳（ほんやく）、翻弄（ほんろう）、翻る（ひるがえる）
+有袋類|ゆうたいるい|カンガルーなどの哺乳類|袋（ふくろ）、手袋（てぶくろ）`,
+4:`微風|そよかぜ|穏やかな弱い風|微風（びふう）、微妙（びみょう）|びふう
+茫然|ぼうぜん|あっけに取られる様子|茫然自失（ぼうぜんじしつ）
+釣瓶落とし|つるべおとし|急に落ちる様子|釣る（つる）、瓶（びん）
+樫の木|かしのき|硬い材を持つ樹木|樫（かし）
+珪藻土|けいそうど|珪藻の殻などが堆積した土|海藻（かいそう）
+鰤|ぶり|海にすむ魚|鰤（ぶり）、魚偏（うおへん）
+火遁|かとん|火を利用して逃れる術|遁走（とんそう）
+端金|はしたがね|わずかな金額|端（はし）、端数（はすう）
+深傷|ふかで|深い傷・大きな打撃|深い（ふかい）、傷（きず）
+呷る|あおる|飲み物を一気に飲む|呷る（あおる）
+逸早く|いちはやく|誰よりも早く|逸脱（いつだつ）、逸れる（それる）
+継母|ままはは|実母でない母|継ぐ（つぐ）、継承（けいしょう）
+嵩張る|かさばる|体積が大きく場所を取る|嵩（かさ）
+些か|いささか|少しばかり|些細（ささい）
+鞍替え|くらがえ|職業や所属を変える|鞍（くら）
+摘入|つみれ|魚のすり身などを丸めた食品|摘む（つまむ）、指摘（してき）
+阿吽|あうん|息の合った状態など|阿吽の呼吸（あうんのこきゅう）
+欠伸|あくび|眠い時などに口を開ける動作|欠ける（かける）、伸びる（のびる）
+齧る|かじる|歯で削り取る|齧る（かじる）
+髑髏|どくろ|頭蓋骨|頭蓋骨（ずがいこつ）
+寿退社|ことぶきたいしゃ|結婚を機に退社すること|寿（ことぶき）、長寿（ちょうじゅ）
+食中り|しょくあたり|食べ物で体調を崩すこと|食中毒（しょくちゅうどく）
+別嬪|べっぴん|美しい女性|別（べつ）
+連む|つるむ|仲間と一緒に行動する|連れる（つれる）、連絡（れんらく）
+捕虜|ほりょ|戦いで捕らえられた人|捕らえる（とらえる）、逮捕（たいほ）
+十二単|じゅうにひとえ|平安時代の女性の装束|単衣（ひとえ）、単純（たんじゅん）
+素面|しらふ|酒に酔っていない状態|素顔（すがお）、面（おもて）
+介党鱈|すけとうだら|たらこの原料となる魚|鱈（たら）|すけそうだら
+四方山話|よもやまばなし|とりとめのない話|四方（しほう）
+醜悪|しゅうあく|見た目や行いが醜いこと|醜い（みにくい）
+自然薯|じねんじょ|山に自生するヤマノイモ|薯蕷（とろろ）
+腹拵え|はらごしらえ|活動前に食事をすること|拵える（こしらえる）
+御御御付|おみおつけ|味噌汁の丁寧な呼び方|御飯（ごはん）、御茶（おちゃ）
+乳母車|うばぐるま|赤ちゃんを乗せる車|乳母（うば）、乳児（にゅうじ）
+徒となる|あだとなる|無駄になる・害になる|徒労（とろう）、徒（あだ）
+罹患率|りかんりつ|病気にかかる割合|罹る（かかる）、患者（かんじゃ）
+摩耶埠頭|まやふとう|神戸港の埠頭名|埠頭（ふとう）、摩擦（まさつ）
+小鳥遊|たかなし|日本の名字|人名の特殊な読み
+未年|ひつじどし|十二支の羊の年|未（ひつじ）、未来（みらい）
+三大疾病|さんだいしっぺい|代表的な三つの病気|疾病（しっぺい）、疾患（しっかん）
+橙色|だいだいいろ|オレンジ色|橙（だいだい）
+申年|さるどし|十二支の猿の年|申す（もうす）、申請（しんせい）
+奇を衒う|きをてらう|わざと変わったことをして目立つ|奇妙（きみょう）、衒う（てらう）
+万屋|よろずや|さまざまな品を扱う店|万（よろず）、万物（ばんぶつ）
+非難囂囂|ひなんごうごう|非難の声が盛んに起こるさま|非難（ひなん）
+雨だれ石を穿つ|あまだれいしをうがつ|小さな努力も続ければ成果を生む|穿つ（うがつ）
+夜業|よなべ|夜遅くまで働くこと|夜業（やぎょう）、作業（さぎょう）|やぎょう
+目が眩れる|めがくれる|視界や判断がくらむ|眩しい（まぶしい）、眩む（くらむ）
+不知火|しらぬい|海上に現れるとされる光|不知火（しらぬい）
+縞鰺|しまあじ|アジ科の魚|縞（しま）、鰺（あじ）
+檄を飛ばす|げきをとばす|自分の主張を広め行動を促す|檄文（げきぶん）
+兵|つわもの|戦士・優れた人物|兵士（へいし）、兵法（へいほう）|へい
+店卸し|たなおろし|商品の在庫を調べること|棚卸し（たなおろし）、卸す（おろす）
+謳い文句|うたいもんく|宣伝に使う言葉|謳う（うたう）、謳歌（おうか）
+嗤う|わらう|あざけり笑う|嘲笑（ちょうしょう）
+公事方御定書|くじかたおさだめがき|江戸幕府の裁判基準を示す法典|公事（くじ）、定める（さだめる）
+紀伊国屋|きのくにや|屋号・名字など|紀伊（きい）
+点す|さす|点を付けるなど|点す（ともす）、点灯（てんとう）|ともす
+気色ばむ|けしきばむ|怒りなどを表情に表す|気色（けしき）、景色（けしき）
+氾濫|はんらん|水があふれる・物があふれる|氾濫（はんらん）、濫用（らんよう）
+春爛漫|はるらんまん|春の花が盛んに咲く様子|天真爛漫（てんしんらんまん）
+揃目|ぞろめ|同じ数字が並ぶこと|揃う（そろう）
+乾|いぬい|北西の方角|乾く（かわく）、乾燥（かんそう）
+案山子|かかし|田畑で鳥を追い払う人形|山（やま）、案（あん）
+円やか|まろやか|味や形が穏やかな様子|円い（まるい）、円形（えんけい）
+烏帽子|えぼし|昔の男性の帽子|烏（からす）、帽子（ぼうし）
+固唾を飲む|かたずをのむ|緊張して成り行きを見守る|唾（つば）、唾液（だえき）
+相容れない|あいいれない|互いに受け入れられない|容れる（いれる）、容認（ようにん）`,
+5:`捏ち上げる|でっちあげる|事実でないことを作る|捏造（ねつぞう）、捏ねる（こねる）
+黴菌|ばいきん|微生物などの俗称|黴（かび）、細菌（さいきん）
+隕ちる|おちる|高い所から落ちる|隕石（いんせき）
+珈琲涅|かふぇいん|カフェインの当て字として登録|珈琲（こーひー）
+痂|かさぶた|傷口にできる固い膜|痂皮（かひ）
+遑がない|いとまがない|時間や余裕がない|遑（いとま）
+恫す|おどす|怖がらせる|恫喝（どうかつ）
+傀儡政権|かいらいせいけん|他の勢力に操られる政権|傀儡（かいらい）
+散撒く|ばらまく|広く散らしてまく|撒く（まく）、散る（ちる）
+真っ新|まっさら|全く新しい状態|新しい（あたらしい）、新（しん）
+蝦で鯛を釣る|えびでたいをつる|小さな投資で大きな利益を得る|蝦（えび）、鯛（たい）
+禍々しい|まがまがしい|不吉である|禍（わざわい）、災禍（さいか）`
+};
+const DEFAULT_WORDS=Object.entries(raw).flatMap(([level,lines])=>lines.split('\n').map((line,i)=>{const [word,reading,meaning,related,alts='']=line.split('|');return {id:level+'-'+i,level:+level,word,reading,meaning,related,alts};}));
+
+const $=s=>document.querySelector(s), KEY='mio-kanji-lab-v1';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const normalize=s=>String(s).normalize('NFKC').trim().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96)).replace(/\s/g,'');
+function isCorrect(w,a){return [w.reading,...(w.alts||'').split(/[、,／]/)].filter(Boolean).some(r=>normalize(r)===normalize(a));}
+function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;}
+let state={words:DEFAULT_WORDS,stats:{},history:[]};try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&Array.isArray(saved.words))state=saved;}catch{}
+let selected=new Set([2,3,4,5]),page='home',quiz=null,editing=null,toastTimer;
+const stat=w=>state.stats[w.id]||{ok:0,bad:0,last:''};
+const mastered=w=>stat(w).last==='ok', weak=w=>stat(w).last==='bad';
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch{toast('保存できません。ブラウザの設定を確認してください。');}}
+function toast(m){$('#toast').textContent=m;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2800);}
+function screen(html){$('#screen').innerHTML=html;window.scrollTo(0,0);}
+function today(){return new Date().toLocaleDateString('ja-JP',{timeZone:'Asia/Tokyo'});}
+function refreshHeader(){let n=state.history.filter(x=>x.date===today()).reduce((s,x)=>s+x.count,0);$('#today').textContent=n?'本日 '+n+' 問学習':'今日も一問ずつ';}
+function nav(p){if(quiz&&page==='quiz'&&!quiz.finished&&!confirm('途中の練習を終了しますか？回答済みの成績は残ります。'))return;quiz=null;page=p;editing=null;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('#breadcrumb').textContent=({home:'ホーム',words:'漢字帳',review:'苦手漢字',add:'新規登録'})[p];refreshHeader();if(p==='home')home();else if(p==='words'||p==='review')list();else form();}
+function levelCount(l){return state.words.filter(w=>w.level===l);}
+function home(){const total=state.words.length,done=state.words.filter(mastered).length,bad=state.words.filter(weak).length;
+screen(`<div class="hero"><div><h1>漢字、攻略しよう。</h1><p class="muted">読み方を入力して、苦手な漢字を得意に。</p></div><div class="motif" aria-hidden="true">学</div></div><div class="metrics"><div class="metric"><span>登録漢字</span><strong>${total}</strong><small>全レベル</small></div><div class="metric"><span>習得済み</span><strong>${done}</strong><small>${total?Math.round(done/total*100):0}% 達成</small></div><div class="metric"><span>要復習</span><strong>${bad}</strong><small>直近の回答が不正解</small></div></div><section class="panel"><div class="section-head"><h2>読み方トレーニング</h2><button class="smallbtn" id="toggleall">${selected.size===4?'すべて解除':'すべて選択'}</button></div><p class="muted">練習したいレベルを選択</p><div class="levelgrid">${[2,3,4,5].map(l=>{let a=levelCount(l),m=a.filter(mastered).length;return `<button class="level ${selected.has(l)?'selected':''}" data-level="${l}" aria-pressed="${selected.has(l)}"><b>レベル ${l}</b><small>${m} / ${a.length} 問習得</small><div class="meter"><i style="width:${a.length?m/a.length*100:0}%"></i></div></button>`}).join('')}</div><div class="controls"><div class="field"><label for="mode">出題範囲</label><select id="mode"><option value="all">すべての漢字</option><option value="unlearned">未習得・苦手のみ</option><option value="weak">苦手のみ</option></select></div><div class="field"><label for="count">出題数</label><select id="count"><option value="all">全問</option><option value="10">10問</option><option value="15">15問</option><option value="30">30問</option><option value="50">50問</option></select></div><button class="primary" id="start" ${selected.size?'':'disabled'}>練習を始める</button></div><div class="round-note">一周したら、不正解だけを繰り返す。すべて正解するまでチャレンジ！</div></section><section class="panel"><div class="section-head"><h2>苦手漢字を復習</h2><span class="pill bad">${bad} 問</span></div><p class="muted">前回間違えた漢字だけを練習できます。</p><button class="secondary" id="quick" ${bad?'':'disabled'}>苦手だけ練習</button></section>`);
+document.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>{const l=+b.dataset.level;selected.has(l)?selected.delete(l):selected.add(l);b.classList.toggle('selected',selected.has(l));b.setAttribute('aria-pressed',selected.has(l));$('#start').disabled=!selected.size;$('#toggleall').textContent=selected.size===4?'すべて解除':'すべて選択';});$('#toggleall').onclick=()=>{selected=selected.size===4?new Set():new Set([2,3,4,5]);home();};$('#start').onclick=()=>{let a=state.words.filter(w=>selected.has(w.level));const m=$('#mode').value;if(m==='unlearned')a=a.filter(w=>!mastered(w));if(m==='weak')a=a.filter(weak);const count=$('#count').value;if(count!=='all')a=shuffle(a).slice(0,+count);start(a);};$('#quick').onclick=()=>start(state.words.filter(weak));}
+function start(words){if(!words.length){toast('出題できる漢字がありません。');return;}quiz={ids:shuffle(words),initial:words.length,index:0,round:1,roundResults:[],allAttempts:0,firstWrong:0,cleared:new Set(),feedback:null,finished:false};page='quiz';document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));$('#breadcrumb').textContent='読み方トレーニング';renderQuestion();}
+function renderQuestion(){const q=quiz,w=q.ids[q.index];screen(`<div class="question-shell"><div class="quiz-progress"><span>第 ${q.round} 周</span><span>${q.index+1} / ${q.ids.length} 問</span></div><div class="meter"><i style="width:${q.index/q.ids.length*100}%"></i></div><div class="statline" style="margin-top:12px"><span class="muted">クリア済み ${q.cleared.size} / ${q.initial}</span><button class="smallbtn" id="exitquiz">終了する</button></div><section class="panel quiz-card"><span class="pill leveltag">レベル ${w.level}</span><div class="quiz-word">${esc(w.word)}</div><form id="answer-form"><label class="muted" for="answer">読み方をひらがなで入力</label><div class="answer-row" style="margin-top:12px"><input id="answer" type="text" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="ひらがなで回答" aria-label="読み方"><button type="submit" class="primary">回答</button></div></form><div id="fb" aria-live="polite"></div><button class="smallbtn" id="skip" style="margin-top:15px">わからない</button></section><p class="tiny" style="text-align:center">Enter で回答・次の問題へ</p></div>`);$('#exitquiz').onclick=()=>nav('home');$('#answer-form').onsubmit=e=>{e.preventDefault();const a=$('#answer').value;if(!a.trim()){toast('読み方を入力してね。');return;}submit(a);};$('#skip').onclick=()=>submit('');$('#answer').focus();}
+function submit(a){const q=quiz;if(q.feedback)return;const w=q.ids[q.index],ok=isCorrect(w,a);q.feedback={w,a,ok};q.roundResults.push(q.feedback);q.allAttempts++;if(ok)q.cleared.add(w.id);if(!ok&&q.round===1)q.firstWrong++;const s=stat(w);state.stats[w.id]={ok:s.ok+(ok?1:0),bad:s.bad+(ok?0:1),last:ok?'ok':'bad'};state.history.push({date:today(),count:1});persist();refreshHeader();$('#answer').disabled=true;$('#answer-form').querySelector('button').disabled=true;$('#skip').hidden=true;$('#fb').innerHTML=`<div class="feedback ${ok?'good':'bad'}"><strong>${ok?'✓ 正解！':'✕ 不正解'}</strong><div class="details">${!ok?`あなたの回答：${esc(a||'未回答')}<br>`:''}正解：<b>${esc(w.reading)}</b>${w.alts?'（別の読み：'+esc(w.alts)+'）':''}${w.meaning?'<br>'+esc(w.meaning):''}${w.related?'<br><b>関連漢字・単語</b><br>'+esc(w.related):''}</div></div><button class="primary wide" id="next" style="margin-top:14px">${q.index+1===q.ids.length?'結果を見る':'次の問題'}</button>`;$('#next').onclick=next;$('#next').focus();}
+function next(){quiz.feedback=null;quiz.index++;if(quiz.index>=quiz.ids.length)results();else renderQuestion();}
+function results(){const q=quiz,miss=q.roundResults.filter(r=>!r.ok);q.finished=!miss.length;screen(`<div class="question-shell"><section class="panel result-summary"><span class="pill ${q.finished?'ok':'leveltag'}">${q.finished?'全問クリア':'第 '+q.round+' 周 結果'}</span><h1 style="margin-top:15px">${q.finished?'おめでとう！':'一周おつかれさま！'}</h1><div class="score-number">${q.finished?q.initial:q.roundResults.length-miss.length}<span style="font-size:24px;color:var(--sub)"> / ${q.finished?q.initial:q.roundResults.length}</span></div><p class="muted">${q.finished?'今回の漢字をすべて正解しました！':'今回の正解数'}</p><div class="metrics" style="margin:20px 0 0"><div class="metric"><span>クリア済み</span><strong>${q.cleared.size}</strong></div><div class="metric"><span>残り</span><strong>${miss.length}</strong></div><div class="metric"><span>全回答数</span><strong>${q.allAttempts}</strong></div></div></section>${miss.length?`<section class="panel"><h2>不正解だった漢字（${miss.length}問）</h2><div class="wordlist">${miss.map(r=>`<div class="wordrow"><div class="wordbody"><strong>${esc(r.w.word)}</strong><span class="reading">${esc(r.w.reading)}</span><small>あなたの回答：${esc(r.a||'未回答')}</small>${r.w.related?'<small>'+esc(r.w.related)+'</small>':''}</div><span class="pill bad">要復習</span></div>`).join('')}</div><button class="primary wide" id="retry" style="margin-top:18px">不正解 ${miss.length} 問を再挑戦</button></section>`:`<section class="panel"><h2>初回の結果</h2><p>初回正解：${q.initial-q.firstWrong}問 ／ 復習した漢字：${q.firstWrong}問</p><button class="primary wide" id="back">ホームに戻る</button></section>`}</div>`);if(miss.length)$('#retry').onclick=()=>{q.ids=shuffle(miss.map(r=>r.w));q.index=0;q.round++;q.roundResults=[];q.feedback=null;renderQuestion();};else $('#back').onclick=()=>nav('home');}
+function list(){const only=page==='review';screen(`<div class="hero"><div><h1>${only?'苦手漢字':'漢字帳'}</h1><p class="muted">${only?'直近で不正解だった漢字を確認・復習。':'読み方・意味・関連語を確認できます。'}</p></div></div><section class="panel"><div class="filters"><input id="search" placeholder="漢字・読み方で検索" aria-label="検索"><select id="levelfilter" aria-label="レベル"><option value="all">全レベル</option>${[2,3,4,5].map(l=>'<option value="'+l+'">レベル '+l+'</option>').join('')}</select><select id="statusfilter" aria-label="習得状況"><option value="all">すべて</option><option value="ok">習得済み</option><option value="bad">苦手</option><option value="new">未学習</option></select></div><div class="section-head"><span class="muted" id="listcount"></span><button class="primary" id="practicefiltered">表示中の漢字を練習</button></div><div class="wordlist" id="wordlist"></div></section>`);let filtered=[];function update(){const s=$('#search').value.trim(),l=$('#levelfilter').value,m=$('#statusfilter').value;filtered=state.words.filter(w=>(!only||weak(w))&&(l==='all'||w.level===+l)&&(m==='all'||(m==='ok'?mastered(w):m==='bad'?weak(w):!stat(w).last))&&(!s||[w.word,w.reading,w.related,w.meaning,w.alts].some(v=>String(v||'').includes(s))));$('#listcount').textContent=filtered.length+' 件';$('#practicefiltered').disabled=!filtered.length;$('#wordlist').innerHTML=filtered.length?filtered.map(w=>`<div class="wordrow"><span class="pill leveltag">Lv.${w.level}</span><div class="wordbody"><strong>${esc(w.word)}</strong><span class="reading">${esc(w.reading)}${w.alts?' / '+esc(w.alts):''}</span>${w.meaning?'<small>'+esc(w.meaning)+'</small>':''}${w.related?'<small>'+esc(w.related)+'</small>':''}</div><span class="pill ${mastered(w)?'ok':weak(w)?'bad':''}">${mastered(w)?'習得済み':weak(w)?'要復習':'未学習'}</span><div class="rowactions"><button class="smallbtn" data-edit="${esc(w.id)}">編集</button><button class="smallbtn" data-del="${esc(w.id)}">削除</button></div></div>`).join(''):'<div class="empty">該当する漢字がありません。</div>';document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{editing=state.words.find(w=>w.id===b.dataset.edit);page='add';$('#breadcrumb').textContent='漢字を編集';form();});document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const w=state.words.find(w=>w.id===b.dataset.del);if(confirm('「'+w.word+'」を削除しますか？')){state.words=state.words.filter(x=>x.id!==w.id);delete state.stats[w.id];persist();update();}});}$('#search').oninput=update;$('#levelfilter').onchange=update;$('#statusfilter').onchange=update;$('#practicefiltered').onclick=()=>start(filtered);update();}
+function form(){const w=editing||{level:2,word:'',reading:'',meaning:'',related:'',alts:''};screen(`<h1>${editing?'漢字を編集':'漢字を追加'}</h1><p class="muted">間違えた漢字をいつでも登録できるよ。</p><section class="panel"><form id="wordform" class="formgrid"><div class="field"><label for="word">漢字・単語 *</label><input id="word" required value="${esc(w.word)}" placeholder="例：訃報"></div><div class="field"><label for="reading">読み方 *</label><input id="reading" required value="${esc(w.reading)}" placeholder="例：ふほう"></div><div class="field"><label for="level">レベル</label><select id="level">${[2,3,4,5].map(l=>'<option '+(w.level===l?'selected':'')+' value="'+l+'">レベル '+l+'</option>').join('')}</select></div><div class="field"><label for="alts">別の正解（読点区切り）</label><input id="alts" value="${esc(w.alts)}" placeholder="例：びふう"></div><div class="field span"><label for="meaning">意味（任意）</label><textarea id="meaning" rows="2">${esc(w.meaning)}</textarea></div><div class="field span"><label for="related">別の読み・関連単語（任意）</label><textarea id="related" rows="3">${esc(w.related)}</textarea></div><div class="controls span"><button type="submit" class="primary">保存する</button><button type="button" id="cancel" class="secondary">キャンセル</button></div></form></section>${editing?'':`<section class="panel"><h2>まとめて追加</h2><p class="muted">1行ごとに「漢字 読み方」の形式で貼り付け。</p><div class="field"><label for="bulklevel">レベル</label><select id="bulklevel">${[2,3,4,5].map(l=>'<option value="'+l+'">レベル '+l+'</option>').join('')}</select></div><textarea id="bulk" rows="5" style="margin:12px 0" placeholder="訃報 ふほう&#10;慈しむ いつくしむ"></textarea><button class="primary" id="bulkadd">まとめて登録</button></section>`}`);$('#cancel').onclick=()=>nav('words');$('#wordform').onsubmit=e=>{e.preventDefault();let v={id:w.id||'custom-'+Date.now(),word:$('#word').value.trim(),reading:normalize($('#reading').value),level:+$('#level').value,meaning:$('#meaning').value.trim(),related:$('#related').value.trim(),alts:$('#alts').value.trim()};if(!v.word||!v.reading)return;if(state.words.some(x=>x.word===v.word&&x.reading===v.reading&&x.id!==v.id)){toast('同じ漢字が登録済みです。');return;}if(editing)state.words=state.words.map(x=>x.id===v.id?v:x);else state.words.push(v);persist();toast('保存しました！');if(editing)nav('words');else form();};if($('#bulkadd'))$('#bulkadd').onclick=()=>{let n=0;for(const [i,line] of $('#bulk').value.split('\n').entries()){const [word,reading]=line.trim().split(/\s+/);if(!word||!reading||state.words.some(w=>w.word===word&&w.reading===normalize(reading)))continue;state.words.push({id:'bulk-'+Date.now()+'-'+i,word,reading:normalize(reading),level:+$('#bulklevel').value,meaning:'',related:'',alts:''});n++;}persist();toast(n+' 件追加しました。');$('#bulk').value='';};}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>nav(b.dataset.page));$('#export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='mio-kanji-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};$('#import').onclick=()=>$('#import-file').click();$('#import-file').onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data.words)||!data.stats||!Array.isArray(data.history)||!data.words.every(w=>typeof w.word==='string'&&typeof w.reading==='string'&&[2,3,4,5].includes(w.level)&&typeof w.id==='string'))throw Error();if(confirm('現在のデータをバックアップで置き換えますか？')){state=data;persist();quiz=null;nav('home');toast('読み込み完了！');}}catch{toast('正しいバックアップファイルを選択してください。');}e.target.value='';};
+nav('home');
+</script></body></html>
